@@ -25,6 +25,7 @@ SI4T/Solr hooks in the Tridion Storage layer by making use of custom DAO classes
 
 [SearchDAOBundle.xml](https://github.com/SI4T/SI4T/blob/master/storage-extensions/conf/SearchDAOBundle.xml) can be found in the [configuration examples folder](https://github.com/SI4T/SI4T/tree/master/storage-extensions/conf).
 
+
 ## Configuring cd_storage_conf.xml
 
 Configuration of cd_storage_conf.xml is needed in two places:
@@ -100,6 +101,7 @@ As is shown in this [example](https://github.com/SI4T/SI4T/blob/master/storage-e
 					</Urls>
 				</Indexer>
 			</Storage>
+
 ## Configuring logback.xml
 
 It is highly recommended to configure output logging for the extension. In case of misconfiguration or other errors, having proper logging information is the fastest way to resolve issues.
