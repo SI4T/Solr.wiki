@@ -1,4 +1,4 @@
-This section is meant as a quick start guide to setup the SI4T / Solr. While exotic configurations, specific tuning, Solr Schema definitions, dependency documentation and Solr configuration in general are not specified here, this page does provide the minimal setup steps to take, which can be used in the majority of Tridion Deployer configurations. All steps listed below are **required** in order to proceed quickly to the more fun parts of it all.
+This section is meant as a quick start guide to setup the SI4T / Solr on the Tridion Deployer side of things. While exotic configurations, specific tuning, Solr Schema definitions, dependency documentation and Solr configuration in general are not specified here, this page does provide the minimal setup steps to take, which can be used in the majority of Tridion Deployer configurations. All steps listed below are **required** in order to proceed quickly to the more fun parts of it all.
 
 ## Prerequisites
 
