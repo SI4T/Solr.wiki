@@ -1,1 +1,0 @@
-The configuration manual will be added shortly.
