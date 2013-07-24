@@ -20,7 +20,7 @@ Both jar files have to be placed inside the /lib directory for each Tridion Depl
 
 Apart from the standard Tridion libraries and their dependencies, the libraries listed [here](https://github.com/SI4T/Solr/tree/master/lib) have to be present in the /lib directory of the Tridion Deployer which is responsible for indexing data. **Warning**: at this time it is recommended to leave the current jar files present in the Deployer's lib directory intact. Do **not** overwrite them, but do place the additional jar files next to the existing ones. At a later stage the full dependency graph will be documented in this wiki.
 
-## Placement of the Search DAO Bundles
+## Placement of the Search DAO Bundle
 
 SI4T/Solr hooks in the Tridion Storage layer by making use of custom DAO classes. In order to make these known to the Tridion Deployer, a separate xml file, SearchDAOBundle.xml must be placed in the configuration directory for the Tridion Deployer. In case a Deployer is used as cd_upload in a servlet container, the file is placed alongside the other deployer configuration files in the WEB-INF/classes directory. In case a .Net Http Deployer is used, the file is placed inside the <deployer-home>/bin/config directory. In case a TRIDION_HOME setup is used, the file is placed in the TRIDION_HOME/config directory.
 
