@@ -13,8 +13,16 @@ The following prerequisites must be met:
 
 SI4T / Solr is delivered in two separate libraries. Both of these libraries can be obtained from github in the following places:
 
-1. [si4t.jar](https://github.com/SI4T/SI4T/tree/master/storage-extensions/dist)
-1. [si4t-solr.jar](https://github.com/SI4T/Solr/tree/master/dist)
+**If you are using SI4T with Tridion 2011:**
+
+* [si4t.jar for Tridion 2011](https://github.com/SI4T/SI4T/tree/master/storage-extensions/dist/Tridion%202011)
+
+**If you are using SI4T with Tridion 2013:**
+
+* [si4t.jar for Tridion 2013](https://github.com/SI4T/SI4T/tree/master/storage-extensions/dist/Tridion%202013)
+
+**For any Tridion version higher than 2011 you will also need SI4T-Solr:**
+* [si4t-solr.jar](https://github.com/SI4T/Solr/tree/master/dist)
 
 Both jar files have to be placed inside the /lib directory for each Tridion Deployer.
 
