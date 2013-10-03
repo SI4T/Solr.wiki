@@ -5,13 +5,15 @@ This section is meant as a quick start guide to setup the SI4T / Solr on the Tri
 The following prerequisites must be met:
 
 1. A properly configured Tridion Deployer, which includes a proper JRE (1.6+), proper Storage configuration and proper logging configuration;
-2. A Solr instance. More information on installing and configuring Solr, Solr cores, fine tuning can be found [here](http://wiki.apache.org/solr/#Installation_and_Configuration). Note that SI4T / Solr is currently built against Solr version **4.2.1**. While the maintainers will release builds for newer Solr versions from time to time, it is also possible to check out the SI4T/Solr source code and do a build yourself in case you need functionality of later versions of Solr.
+2. A Solr instance. More information on installing and configuring Solr, Solr cores, fine tuning can be found [here](http://wiki.apache.org/solr/#Installation_and_Configuration). Note that SI4T / Solr is currently built against Solr version **4.4.0**. While the maintainers will release builds for newer Solr versions from time to time, it is also possible to check out the SI4T/Solr source code and do a build yourself in case you need functionality of later versions of Solr.
 3. The Tridion Deployer connects to the Solr instance over http. It is therefore necessary to ensure that both the user under which the Tridion Deployer is running and the machine on which the Deployer is running are allowed to connect to the Solr instance on the configured Solr instance port.
 4. The [SI4T TBBs](https://github.com/SI4T/SI4T/tree/master/tbbs) in order to publish out content which needs to be indexed.
 
 ##  Placement of libraries in the Tridion Deployer's lib directory
 
 SI4T / Solr is delivered in two separate libraries. Both of these libraries can be obtained from github in the following places:
+
+### SI4T - the Storage Extension: 
 
 **If you are using SI4T with Tridion 2011:**
 
@@ -21,12 +23,25 @@ SI4T / Solr is delivered in two separate libraries. Both of these libraries can 
 
 * [si4t.jar for Tridion 2013](https://github.com/SI4T/SI4T/tree/master/storage-extensions/dist/Tridion%202013)
 
-**For any Tridion version higher than 2011 you will also need SI4T-Solr:**
-* [si4t-solr.jar](https://github.com/SI4T/Solr/tree/master/dist)
+### SI4T-Solr - the actual indexing library:
+
+**If you are using SI4T with Tridion 2011 and a Solr version lower than 4.4.0:**
+* [si4t-solr.jar](https://github.com/SI4T/Solr/tree/Tridion-2011/dist)
+
+**If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
+* [si4t-solr.jar](https://github.com/SI4T/Solr/blob/master/dist)
 
 Both jar files have to be placed inside the /lib directory for each Tridion Deployer.
 
-Apart from the standard Tridion libraries and their dependencies, the libraries listed [here](https://github.com/SI4T/Solr/tree/master/lib) have to be present in the /lib directory of the Tridion Deployer which is responsible for indexing data. **Warning**: at this time it is recommended to leave the current jar files present in the Deployer's lib directory intact. Do **not** overwrite them, but do place the additional jar files next to the existing ones. At a later stage the full dependency graph will be documented in this wiki.
+### Copying additional dependencies
+
+Apart from the standard Tridion libraries and their dependencies, extra dependencies are needed to properly load the Solr indexing mechanism. The libraries listed below have to be present in the /lib directory of the Tridion Deployer. Cross check your /lib directory with the /lib directories listed below. **Note that Tridion 2011 and Tridion 2013 as well as Solr 4.2.1 and Solr 4.4.0 require different libraries**. Compare your lib directory with either one listed below and add all missing jar files for each version. You'll note that the cd_*.jar libs are missing in the lib directories below; obviously you will need them present in your own lib directory.
+
+**If you are using SI4T with Tridion 2011 and a Solr version lower than 4.4.0:**
+* [Tridion 2011 and Solr < 4.4.0 libs](https://github.com/SI4T/Solr/tree/Tridion-2011/lib)
+
+**If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
+* [Tridion 2013 and Solr 4.4.0 libs](https://github.com/SI4T/Solr/tree/master/lib)
 
 ## Placement of the Search DAO Bundle
 
