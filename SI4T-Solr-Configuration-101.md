@@ -43,6 +43,8 @@ Apart from the standard Tridion libraries and their dependencies, extra dependen
 **If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
 * [Tridion 2013 and Solr 4.4.0 libs](https://github.com/SI4T/Solr/tree/master/lib)
 
+As further note: it is possible to cross mix Solr versions, eg. using Solr 4.2.1 with Tridion 2013 or Solr 4.4.0 with Tridion 2011, but I leave it to the reader to mix the proper set of jar files in case this is needed.
+
 ## Placement of the Search DAO Bundle
 
 SI4T/Solr hooks in the Tridion Storage layer by making use of custom DAO classes. In order to make these known to the Tridion Deployer, a separate xml file, SearchDAOBundle.xml must be placed in the configuration directory for the Tridion Deployer. In case a Deployer is used as cd_upload in a servlet container, the file is placed alongside the other deployer configuration files in the WEB-INF/classes directory. In case a .Net Http Deployer is used, the file is placed inside the <deployer-home>/bin/config directory. In case a TRIDION_HOME setup is used, the file is placed in the TRIDION_HOME/config directory.
