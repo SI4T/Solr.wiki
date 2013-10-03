@@ -51,6 +51,7 @@ SI4T/Solr hooks in the Tridion Storage layer by making use of custom DAO classes
 
 [SearchDAOBundle.xml](https://github.com/SI4T/SI4T/blob/master/storage-extensions/conf/SearchDAOBundle.xml) can be found in the [configuration examples folder](https://github.com/SI4T/SI4T/tree/master/storage-extensions/conf).
 
+**Note:** If you do not make use of either the persistence or the filesystem Factory DAO configuration set in your Storage configuration, comment out those DAOs in SearchDAOBundle.xml for the respective two types of Storage as well.
 
 ## Configuring cd_storage_conf.xml
 
