@@ -161,6 +161,10 @@ The relevant parts are:
 		<appender-ref ref="extensions" />
 	</logger>```
 
-## All Done.
+## All Done
 
 Restart the Deployer instance. Publish out pages which have been configured to be indexed and check the logging and the Solr instance for successful indexing or errors which may have occured.
+
+## Next step: configure Solr
+
+The Solr / Lucene search index has be configured in order to properly index fields coming from the Tridion CM. The minimal schema configuration needed for SI4T can be found on the [Solr Schema Configuration](https://github.com/SI4T/Solr/wiki/Solr-Schema-Configuration) page.
