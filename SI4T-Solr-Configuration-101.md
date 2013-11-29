@@ -139,19 +139,14 @@ The relevant parts are:
 
 The appender for the extension:
 
-
-
-`<appender name="extensions" class="ch.qos.logback.core.FileAppender">`
-
+```
+<appender name="extensions" class="ch.qos.logback.core.FileAppender">
 	<file>${log.folder}/cd_extensions.log</file>
 	<append>true</append>
 	<encoder>
-
 		<pattern>${log.pattern}</pattern>
-
 	</encoder>
-
-`</appender>`
+</appender>```
 
 
 The configuration of namespaces to log:
