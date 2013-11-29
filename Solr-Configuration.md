@@ -1,1 +1,0 @@
-Notes on configuring Solr for use with SI4T will be added soon!
