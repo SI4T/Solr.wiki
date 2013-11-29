@@ -137,10 +137,9 @@ An example [logback.xml](https://github.com/SI4T/SI4T/blob/master/storage-extens
 
 The relevant parts are:
 
-The appender for the extension:
+1. The appender for the extension:
 
-```
-<appender name="extensions" class="ch.qos.logback.core.FileAppender">
+```<appender name="extensions" class="ch.qos.logback.core.FileAppender">
 	<file>${log.folder}/cd_extensions.log</file>
 	<append>true</append>
 	<encoder>
@@ -149,11 +148,10 @@ The appender for the extension:
 </appender>```
 
 
-The configuration of namespaces to log:
+2. The configuration of namespaces to log:
 
 
-
-	<!-- SI4T:
+```<!-- SI4T:
 			Example logging. Turn off (or set to ERROR) when happy.
 	-->
 	<logger name="com.tridion.storage.si4t" level="DEBUG" additivity="false">
@@ -161,8 +159,7 @@ The configuration of namespaces to log:
 	</logger>
 	<logger name="org.si4t.solr" level="TRACE" additivity="false">
 		<appender-ref ref="extensions" />
-	</logger>
-
+	</logger>```
 
 ## All Done.
 
