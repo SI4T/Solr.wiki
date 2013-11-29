@@ -48,10 +48,12 @@ SI4T's schema.xml must have the following minimal structure:
 		<field name="url"     type="string"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="pubdate"     type="tdate"    indexed="true"  stored="true"  multiValued="false" />
 		<!-- end SI4T Mandatory Fields -->
-
 		<!-- Fields configured in the standard SI4T TBB -->
+		<field name="title"     type="string"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="publicationid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="schemaid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+		<field name="parentsgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+		<field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="sgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="body" type="text_general"    indexed="true"  stored="true"  multiValued="true" />
