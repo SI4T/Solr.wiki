@@ -54,7 +54,7 @@ SI4T's schema.xml must have the following minimal structure:
 		<field name="schemaid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="parentsgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="sgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+		<field name="sgid"     type="tint"    indexed="true"  stored="true"  multiValued="true" />
 		<field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
 		<field name="body" type="text_general"    indexed="true"  stored="true"  multiValued="true" />
 		
