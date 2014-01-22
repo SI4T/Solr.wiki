@@ -89,6 +89,8 @@ SI4T's schema.xml must have the following minimal structure:
 		<!-- Binary extraction storage fields -->
 		<field name="BinaryEmbeddedTitle"     type="string"    indexed="true"  stored="true"  multiValued="true" />
 		<field name="binary_content" type="text_general"    indexed="true"  stored="true"  multiValued="false" />
+		<field name="fileType" type="string"    indexed="true"  stored="true"  multiValued="false" />
+		<field name="fileSize" type="string"    indexed="true"  stored="true"  multiValued="false" />
 		<!-- ignore any other field, including anything other than binary_content -->
 		<dynamicField name="*" type="ignored" />
 		<dynamicField name="binary_*" type="ignored" />
