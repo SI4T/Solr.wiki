@@ -44,19 +44,20 @@ SI4T's schema.xml must have the following minimal structure:
 	</types>
 	<fields>
 		<!-- SI4T Mandatory fields -->
-		<field name="id"       type="string"    indexed="true"  stored="true"  multiValued="false" required="true"/>
-		<field name="url"     type="string"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="pubdate"     type="tdate"    indexed="true"  stored="true"  multiValued="false" />
-		<!-- end SI4T Mandatory Fields -->
-		<!-- Fields configured in the standard SI4T TBB -->
-		<field name="title"     type="string"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="publicationid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="schemaid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="parentsgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
-		<field name="sgid"     type="tint"    indexed="true"  stored="true"  multiValued="true" />
-		<field name="body" type="text_general"    indexed="true"  stored="true"  multiValued="true" />
-		
+                    <field name="id"       type="string"    indexed="true"  stored="true"  multiValued="false" required="true"/>
+                    <field name="url"     type="string"    indexed="true"  stored="true"  multiValued="false" />
+                    <field name="pubdate"     type="tdate"    indexed="true"  stored="true"  multiValued="false" />
+                 <!-- end SI4T Mandatory Fields -->
+                 <!-- Fields configured in the standard SI4T TBB -->
+                 <field name="title"     type="string"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="publicationid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="schemaid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="itemtype"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="parentsgid"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="sgid"     type="tint"    indexed="true"  stored="true"  multiValued="true" />
+                 <field name="type"     type="tint"    indexed="true"  stored="true"  multiValued="false" />
+                 <field name="body" type="text_general"    indexed="true"  stored="true"  multiValued="true" />
+		 <field name="_version_" type="long" indexed="true" stored="true"/>
 		<!-- 
 			place any other custom field configuration here 
 			If for example a custom field 'customerid' is added through the SI4T TBB like so:
