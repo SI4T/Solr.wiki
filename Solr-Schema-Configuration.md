@@ -1,6 +1,5 @@
 SI4T's schema.xml must have the following minimal structure:
 
-```
 <?xml version="1.0" ?>
 <!--
  Licensed to the Apache Software Foundation (ASF) under one or more
@@ -41,6 +40,7 @@ SI4T's schema.xml must have the following minimal structure:
 				<filter class="solr.LowerCaseFilterFactory"/>
 			</analyzer>
 		</fieldType>
+		<fieldType name="long" class="solr.TrieLongField" precisionStep="0" positionIncrementGap="0"/>
 	</types>
 	<fields>
 		<!-- SI4T Mandatory fields -->
@@ -103,4 +103,4 @@ SI4T's schema.xml must have the following minimal structure:
 	<defaultSearchField>searchall</defaultSearchField>
 	<!-- SolrQueryParser configuration: defaultOperator="AND|OR" -->
 	<solrQueryParser defaultOperator="OR"/>
-</schema>```
+</schema>
