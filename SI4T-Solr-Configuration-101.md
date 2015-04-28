@@ -116,6 +116,7 @@ As is shown in this [example](https://github.com/SI4T/SI4T/blob/master/storage-e
 			<Storage Type="filesystem" 
 					Class="com.tridion.storage.si4t.FSSearchDAOFactory" 
 					Id="defaultFile" defaultFilesystem="false" defaultStorage="false">
+				<Root Path="[STORAGE_PATH]" />
 				<Indexer 
 					Class="org.si4t.solr.SolrIndexer" 
 					Mode="http" 
