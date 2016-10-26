@@ -26,7 +26,7 @@ SI4T / Solr is delivered in two separate libraries. Both of these libraries can 
 ### SI4T-Solr - the actual indexing library:
 
 **If you are using SI4T with Tridion 2011 and a Solr version lower than 4.4.0:**
-* [si4t-solr.jar](https://github.com/SI4T/Solr/raw/Tridion-2011/dist/si4t-solr.jar)
+* [si4t-solr.jar](https://github.com/SI4T/Solr/raw/Tridion-2011/dist/si4t-solr-1.0.jar)
 
 **If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
 * [si4t-solr.jar](https://github.com/SI4T/Solr/raw/master/dist/si4t-solr.jar)
