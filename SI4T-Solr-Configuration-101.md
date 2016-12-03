@@ -4,8 +4,8 @@ This section is meant as a quick start guide to setup the SI4T / Solr on the Tri
 
 The following prerequisites must be met:
 
-1. A properly configured Tridion Deployer, which includes a proper JRE (1.6+), proper Storage configuration and proper logging configuration;
-2. A Solr instance. More information on installing and configuring Solr, Solr cores, fine tuning can be found [here](http://wiki.apache.org/solr/#Installation_and_Configuration). Note that SI4T / Solr is currently built against Solr version **4.4.0**. While the maintainers will release builds for newer Solr versions from time to time, it is also possible to check out the SI4T/Solr source code and do a build yourself in case you need functionality of later versions of Solr.
+1. A properly configured Tridion Deployer, which includes a proper Tridion version supportedd JRE (1.6+), proper Storage configuration and proper logging configuration;
+2. A Solr instance. More information on installing and configuring Solr, Solr cores, fine tuning can be found [here](http://wiki.apache.org/solr/#Installation_and_Configuration). Note that SI4T / Solr is currently built against Solr version **4.4.0** for Tridion 2011 and Tridion 2013 and against version **4.10.2** for SDL Web 8. While the maintainers will release builds for newer Solr versions from time to time, it is also possible to check out the SI4T/Solr source code and do a build yourself in case you need functionality of later versions of Solr.
 3. The Tridion Deployer connects to the Solr instance over http. It is therefore necessary to ensure that both the user under which the Tridion Deployer is running and the machine on which the Deployer is running are allowed to connect to the Solr instance on the configured Solr instance port.
 4. The [SI4T TBBs](https://github.com/SI4T/SI4T/tree/master/tbbs) in order to publish out content which needs to be indexed.
 
@@ -17,11 +17,16 @@ SI4T / Solr is delivered in two separate libraries. Both of these libraries can 
 
 **If you are using SI4T with Tridion 2011:**
 
-* [si4t.jar for Tridion 2011](https://github.com/SI4T/SI4T/raw/master/storage-extensions/dist/Tridion%202011/si4t.jar)
+* [si4t-1.0.jar for Tridion 2011](https://github.com/SI4T/SI4T/releases/download/1.0.2011/si4t-se-1.0.jar)
 
 **If you are using SI4T with Tridion 2013:**
 
-* [si4t.jar for Tridion 2013](https://github.com/SI4T/SI4T/raw/master/storage-extensions/dist/Tridion%202013/si4t.jar)
+* [si4t-1.1.jar for Tridion 2013](https://github.com/SI4T/SI4T/releases/download/1.1.2013/si4t-se-1.1.jar)
+
+**If you are using SI4T with Web 8**
+
+* [si4t-1.2.jar for SDL Web 8](https://github.com/SI4T/SI4T/releases/download/1.2/si4t-se-1.2.jar)
+
 
 ### SI4T-Solr - the actual indexing library:
 
@@ -42,6 +47,10 @@ Apart from the standard Tridion libraries and their dependencies, extra dependen
 
 **If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
 * [Tridion 2013 and Solr 4.4.0 libs](https://github.com/SI4T/Solr/tree/master/lib)
+
+**If you are using SI4T with SDL Web 8 and Solr 4.8.0+:**
+
+
 
 As further note: it is possible to cross mix Solr versions, eg. using Solr 4.2.1 with Tridion 2013 or Solr 4.4.0 with Tridion 2011, but I leave it to the reader to mix the proper set of jar files in case this is needed.
 
