@@ -31,12 +31,15 @@ SI4T / Solr is delivered in two separate libraries. Both of these libraries can 
 ### SI4T-Solr - the actual indexing library:
 
 **If you are using SI4T with Tridion 2011 and a Solr version lower than 4.4.0:**
-* [si4t-solr.jar](https://github.com/SI4T/Solr/raw/Tridion-2011/dist/si4t-solr-1.0.jar)
+* [si4t-solr.jar](https://github.com/SI4T/Solr/releases/download/1.0/si4t-solr-1.0.jar)
 
 **If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
-* [si4t-solr.jar](https://github.com/SI4T/Solr/raw/master/dist/si4t-solr.jar)
+* [si4t-solr.jar](https://github.com/SI4T/Solr/releases/download/1.1/si4t-solr-1.1.jar)
 
-Both jar files have to be placed inside the /lib directory for each Tridion Deployer.
+**If you are using SI4T with SDL Web 8 and Solr 4.8.0+:**
+* [si4t-solr.jar](https://github.com/SI4T/Solr/releases/download/1.2/si4t-solr-1.2.jar)
+
+Both jar files have to be placed inside the /lib directory for each Tridion Deployer. If you are on SDL Web 8, place both jar files, including the dependencies in the *services/deployer-service/* directory
 
 ### Copying additional dependencies
 
@@ -46,11 +49,11 @@ Apart from the standard Tridion libraries and their dependencies, extra dependen
 * [Tridion 2011 and Solr < 4.4.0 libs](https://github.com/SI4T/Solr/tree/Tridion-2011/lib)
 
 **If you are using SI4T with Tridion 2013 and Solr 4.4.0+:**
-* [Tridion 2013 and Solr 4.4.0 libs](https://github.com/SI4T/Solr/tree/master/lib)
+* [Tridion 2013 and Solr 4.4.0 libs](https://github.com/SI4T/Solr/tree/master/lib/T2011-2013)
 
 **If you are using SI4T with SDL Web 8 and Solr 4.8.0+:**
 
-
+* [SDL Web 8 and Solr4J 4.10.2 libs](https://github.com/SI4T/Solr/tree/master/lib/web8)
 
 As further note: it is possible to cross mix Solr versions, eg. using Solr 4.2.1 with Tridion 2013 or Solr 4.4.0 with Tridion 2011, but I leave it to the reader to mix the proper set of jar files in case this is needed.
 
