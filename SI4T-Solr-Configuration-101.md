@@ -53,7 +53,7 @@ Apart from the standard Tridion libraries and their dependencies, extra dependen
 
 **If you are using SI4T with SDL Web 8 and Solr 4.8.0+:**
 
-* [SDL Web 8 and Solr4J 4.10.2 libs](https://github.com/SI4T/Solr/tree/master/lib/web8)
+* [SDL Web 8 and SolrJ 4.10.2 libs](https://github.com/SI4T/Solr/tree/master/lib/web8)
 
 As further note: it is possible to cross mix Solr versions, eg. using Solr 4.2.1 with Tridion 2013 or Solr 4.4.0 with Tridion 2011, but I leave it to the reader to mix the proper set of jar files in case this is needed.
 
