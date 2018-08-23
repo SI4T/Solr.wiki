@@ -25,7 +25,7 @@ SI4T / Solr is delivered in two separate libraries. Both of these libraries can 
 
 **If you are using SI4T with Web 8**
 
-* [si4t-1.2.jar for SDL Web 8](https://github.com/SI4T/SI4T/releases/download/1.2/si4t-se-1.2.jar)
+* [si4t-1.3.jar for SDL Web 8](https://github.com/SI4T/SI4T/releases/download/1.3/si4t-se-1.3.jar)
 
 
 ### SI4T-Solr - the actual indexing library:
